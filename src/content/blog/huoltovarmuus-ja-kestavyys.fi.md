@@ -4,6 +4,11 @@ title: Huoltovarmuus ja kestävyys samalla rahalla
 description: Vihreiden puolueohjelma ja maa- ja metsätalousministeriön virkanäkemys ovat yllättävän samanhenkiset. Markkinavihreä lukutapa yhdistää ne — kannusteilla, hintalapuilla haitoille ja tukien uudelleenohjauksella.
 date: 2026-08-30
 author: Jaakko Kyrö
+heroKicker: Markkinavihreä lukutapa
+heroLines:
+  - Huoltovarmuus
+  - ja kestävyys
+  - samalla rahalla.
 ---
 
 Vihreiden toukokuussa hyväksymä [puolueohjelma 2027–2031](https://www.vihreat.fi/vihreiden-puolueohjelma-2027-2031/) ottaa kantaa moniin maatalouspolittisiin asioihin. Tässä tarkastelen maa- ja metsätalousministeriön virkakunnan [puheenvuoroa tulevalle hallituskaudelle](https://mmm.fi/mmmvirkanakemys2027) Vihreiden puolueohjelmaa vasten. Pintapuolisesti ne eroavat paljonkin toisistaan: toinen vaatii sitovaa luontosääntelyä, toinen alkutuotannon kannattavuutta ja ennakoitavuutta. Onko asia sittenkään noin yksioikoinen?

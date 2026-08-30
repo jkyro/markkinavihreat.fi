@@ -3,6 +3,11 @@ locale: en
 title: Security of supply and sustainability on the same budget
 description: The Greens' party programme and the Ministry of Agriculture and Forestry's civil service paper are surprisingly aligned. A market-green reading unites them — with incentives, price tags on harm, and redirected subsidies.
 date: 2026-08-30
+heroKicker: A market-green reading
+heroLines:
+  - Security of supply
+  - and sustainability
+  - on the same budget.
 ---
 
 Two documents published this year have rarely been read side by side: the Finnish Greens' [party programme for 2027–2031](https://www.vihreat.fi/vihreiden-puolueohjelma-2027-2031/), adopted in May, and the Ministry of Agriculture and Forestry's [civil service paper for the next government term](https://mmm.fi/mmmvirkanakemys2027). On the surface they are at odds: one demands binding nature regulation, the other profitability and predictability for primary production. Read more carefully, they tell the same story.

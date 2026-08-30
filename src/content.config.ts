@@ -81,6 +81,10 @@ const blog = defineCollection({
     description: z.string(),
     date: z.coerce.date(),
     author: z.string().optional(),
+    // Optional program-style hero: short label above the heading, and display
+    // lines whose last line is rendered in the accent color.
+    heroKicker: z.string().optional(),
+    heroLines: z.array(z.string()).min(1).optional(),
   }),
 })
 

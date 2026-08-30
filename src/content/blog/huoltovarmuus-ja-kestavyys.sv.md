@@ -3,6 +3,11 @@ locale: sv
 title: Försörjningsberedskap och hållbarhet för samma pengar
 description: De grönas partiprogram och jord- och skogsbruksministeriets tjänstemannainlaga är förvånansvärt samstämmiga. En marknadsgrön läsning förenar dem — med incitament, prislappar på skador och omfördelning av stöd.
 date: 2026-08-30
+heroKicker: En marknadsgrön läsning
+heroLines:
+  - Försörjningsberedskap
+  - och hållbarhet
+  - för samma pengar.
 ---
 
 I år har två dokument publicerats som sällan lästs sida vid sida: De grönas [partiprogram 2027–2031](https://www.vihreat.fi/wp-content/uploads/2026/06/Partiprogram2026.pdf) som antogs i maj, och jord- och skogsbruksministeriets tjänstemannakårs [inlaga inför den kommande regeringsperioden](https://mmm.fi/mmmvirkanakemys2027). Ytligt sett står de emot varandra: det ena kräver bindande naturregleringar, det andra lönsamhet och förutsägbarhet för primärproduktionen. Läser man noggrannare berättar de samma historia.
